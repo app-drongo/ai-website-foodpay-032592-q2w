@@ -1,0 +1,49 @@
+/* Generated Theme - 2025-12-07T16:30:17.020Z */
+@import "tailwindcss";
+
+:root {
+  --background: 0.98 0 0;
+  --foreground: 0.12 0 0;
+  --primary: 0.35 0.18 140;
+  --primary-foreground: 0.98 0 0;
+  --secondary: 0.72 0.12 135;
+  --secondary-foreground: 0.15 0 0;
+  --accent: 0.45 0.20 125;
+  --accent-foreground: 0.98 0 0;
+  --muted: 220 15% 95%;
+  --muted-foreground: 220 10% 40%;
+  --card: 0.98 0 0;
+  --card-foreground: 0.12 0 0;
+  --border: 220 15% 90%;
+  --input: 220 15% 90%;
+  --ring: 0.35 0.18 140;
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: 0.15 0 0;
+  --foreground: 0.95 0 0;
+  --primary: 0.60 0.18 140;
+  --primary-foreground: 0.12 0 0;
+  --secondary: 0.30 0.12 135;
+  --secondary-foreground: 0.95 0 0;
+  --accent: 0.65 0.20 125;
+  --accent-foreground: 0.12 0 0;
+  --muted: 220 15% 20%;
+  --muted-foreground: 220 10% 60%;
+  --card: 0.15 0 0;
+  --card-foreground: 0.95 0 0;
+  --border: 220 15% 25%;
+  --input: 220 15% 25%;
+  --ring: 0.60 0.18 140;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
